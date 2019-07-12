@@ -2,6 +2,8 @@ Welcome to the Velocity WordPress theme Wiki! Here you can find more information
 
 The Velocity theme supports posts and has a special post type for displaying projects and work in a portfolio style. It is built for optimum performance and can load very fast on proper hosting.
 
+A live website using the Velocity WordPress theme can be found [here](https://michieltramper.com). This is the theme authors personal blog and portfolio. Velocity is maintained by [Make it WorkPress](https://www.makeitworkpress.com/wordpress-themes/velocity/)
+
 ## Installation
 * Download the ZIP file for the latest [release](https://github.com/makeitworkpress/velocity/releases)
 * Rename the file to velocity
