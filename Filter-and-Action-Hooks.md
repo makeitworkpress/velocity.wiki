@@ -105,7 +105,7 @@ add_filter('velocity_configurations', function($config) {
     // Example of registering a new customizer panel, according to the specifications of WP Custom Fields on  https://github.com/makeitworkpress/wp-custom-fields
     $config['settings'][] = [ 
         'frame'         => 'customizer', 
-        'description'   => __('Custom Customizer settings for the VelocityTheme.', 'linden'),
+        'description'   => __('Custom Customizer settings for the Velocity Theme.', 'velocity'),
         'id'            => 'custom_customizer',
         'title'         => __('Velocity', 'velocity'), 
         'sections'      => [
