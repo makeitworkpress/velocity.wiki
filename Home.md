@@ -1,8 +1,8 @@
 Welcome to the Velocity WordPress theme Wiki! Here you can find more information concerning the installation of the free Velocity WordPress blogging and portfolio theme. 
 
-The Velocity theme supports posts and has a special post type for displaying projects and work in a portfolio style. It is built for optimum performance and can load very fast on proper hosting.
+The Velocity theme supports posts and has a special post type for displaying projects and work in a portfolio style. It is built for optimum performance and can load very fast on proper hosting, for example within 250ms. Moreover, it does not require jQuery on the front-end to function properly.
 
-A live website using the Velocity WordPress theme can be found [here](https://michieltramper.com). This is the theme authors personal blog and portfolio. Velocity is maintained by [Make it WorkPress](https://www.makeitworkpress.com/wordpress-themes/velocity/)
+A live website using the Velocity WordPress theme can be found [here](https://michieltramper.com). This is the theme of the author's personal blog and portfolio. Velocity is maintained by [Make it WorkPress](https://www.makeitworkpress.com/wordpress-themes/velocity/)
 
 ## Installation
 * Download the ZIP file for the latest [release](https://github.com/makeitworkpress/velocity/releases)
@@ -12,7 +12,7 @@ A live website using the Velocity WordPress theme can be found [here](https://mi
 That wasn't too hard, wasn't it?
 
 ## Basic Settings
-The Velocity WordPress theme has basic options available in the options screen to allow you to add Google Analytics and perform basic optimizations and set-up scripts for adverts. Find more information on the [Settings Wiki Page](https://github.com/makeitworkpress/velocity/wiki/Basic-Settings).  
+The Velocity WordPress theme has basic options available in the options screen to allow you to add Google Analytics, perform basic optimizations and set-up scripts for adverts. Find more information on the [Settings Wiki Page](https://github.com/makeitworkpress/velocity/wiki/Basic-Settings).  
 
 ## Customization
 The Velocity theme has numerous settings in the WordPress Customizer. This allows you to customize the layout, colours and typography of the theme. Find more information on the [Customization Wiki Page](https://github.com/makeitworkpress/velocity/wiki/Customization).  
