@@ -1,0 +1,1 @@
+The Velocity WordPress Theme was developed by Michiel Tramper from [Make it WorkPress](https://makeitwork.press/wordpress-themes/velocity)
